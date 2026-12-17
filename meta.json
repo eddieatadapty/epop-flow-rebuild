@@ -1,0 +1,26 @@
+{
+  "app": "Epop",
+  "domain": "epop.ai",
+  "page": "https://eddieatadapty.github.io/epop-flow-rebuild/",
+  "scope": "flows",
+  "langs": ["en", "ko", "ja"],
+  "flows": [
+    { "channel": "YouTube", "headline": "When the words click, English clicks.", "asks": ["Where will you use these words?"], "paywall_opens_on": "their words and Lv over your percentile chart, the year preselected", "note": "a nine-word check gives them a vocabulary level before any price" },
+    { "channel": "Meta", "headline": "“No way!” How would you say it in English?", "asks": ["When do you want to sound natural?"], "paywall_opens_on": "“You just said ‘As if.’” with your rating and a review", "note": "they type the carousel's own phrase in your lesson card first" },
+    { "channel": "Google AdMob", "headline": "Play your first round. No sign-up.", "asks": ["How is your English today?"], "paywall_opens_on": "“We’ll bring ‘give’ back before you forget it”: today, in 10 days, in 50", "note": "they play the AdMob video's cup round, with its own hint after a miss" }
+  ],
+  "prices": { "yearly": "$99.99", "monthly": "$14.99", "yearly_per_month": "$8.33", "saving": "44% less than monthly", "source": "App Store listing (US); Korea from their Korean plan page, Japan from the Japanese App Store" },
+  "rebuild": "each install opens on the ad it came from, answers one question, gets a first win in your lesson card, then meets a paywall that names what they just did",
+  "ideas": [
+    { "n": 1, "title": "Open on the ad’s promise", "screen": "Welcome", "outcome": "+5–10% purchases" },
+    { "n": 2, "title": "Ask one question, and use the answer", "screen": "One question", "outcome": "+5–10% purchases" },
+    { "n": 3, "title": "A first win before any price", "screen": "First win", "outcome": "+10–20% purchases" },
+    { "n": 4, "title": "A paywall that names what they just did", "screen": "Paywall", "outcome": "+5–15% purchases" },
+    { "n": 5, "title": "Make the yearly saving plain", "screen": "Paywall", "outcome": "+5–10% ARPU" }
+  ],
+  "outcome": { "cr": "+10–20% purchases", "arpu": "+5–10% ARPU" },
+  "findings": [
+    "Your plan pages sell the year for less on the web (¥9,900 against ¥11,900 in the App Store, ₩99,000 against ₩119,000)",
+    "You don’t run Apple Ads today"
+  ]
+}
