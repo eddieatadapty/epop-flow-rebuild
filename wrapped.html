@@ -1,0 +1,872 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Epop Wrapped 2026</title>
+<meta name="description" content="A holiday growth audit for Epop from Adapty: what learners say, what your plans show and five ideas for 2027.">
+<meta property="og:title" content="Epop, your 2026 is wrapped">
+<meta property="og:description" content="What learners say, what your plans show and five ideas for 2027. A holiday growth audit from Adapty.">
+<meta property="og:url" content="https://eddieatadapty.github.io/epop-flow-rebuild/wrapped.html">
+<meta property="og:image" content="https://eddieatadapty.github.io/epop-flow-rebuild/assets/wrapped/epop-wrapped-og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://eddieatadapty.github.io/epop-flow-rebuild/assets/wrapped/epop-wrapped-og.png">
+<link rel="icon" href="assets/brand/appstore-icon.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=Noto+Sans+KR:wght@500;700;900&family=Noto+Sans+JP:wght@500;700;900&family=Fraunces:ital,opsz,wght@1,9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Epop: their navy #0c0153 and purples (#8331ff logo, #9787ff, #675deb), their gold #fed473, sky #44c7ff and pink #feb6bb
+     from brand.json; a winter night with snow and string lights, no tree, no Santa, no mascots */
+  --night:#0c0153; --night2:#160a6b; --purple:#8331ff; --lav:#9787ff; --iris:#675deb; --pale:#f0edff; --pale2:#f6f5f9;
+  --gold:#fed473; --gold2:#f3cc7a; --sky:#44c7ff; --pink:#feb6bb; --lime:#e7feba;
+  --ink:#0c0153; --white:#ffffff;
+  --grad:linear-gradient(90deg,#fed473,#feb6bb);
+  --sans:'Inter','Noto Sans KR','Noto Sans JP',-apple-system,system-ui,sans-serif; --serif:'Fraunces',Georgia,serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--night);color:var(--white);font-family:var(--sans);overflow:hidden;-webkit-font-smoothing:antialiased}
+html:lang(ko) body{word-break:keep-all}
+html:lang(ja) body{word-break:auto-phrase;line-break:strict}
+[lang=ja]{word-break:auto-phrase!important;line-break:strict}
+html:lang(en) .h,html:lang(ko) .h{text-wrap:balance}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+/* CJK has no italic serif: the accent words stay bold sans with the gold fill */
+html:lang(ko) em,html:lang(ja) em{font-family:var(--sans)!important;font-style:normal!important;font-weight:900!important;letter-spacing:-.02em!important}
+
+/* ───────── gift scene: a snowy winter night ───────── */
+.scene{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  background:linear-gradient(180deg,#0c0153 0%,#160a6b 40%,#3a1fa8 70%,#675deb 88%,#9787ff 100%);overflow:hidden}
+.glow{position:absolute;left:50%;bottom:20px;width:900px;height:460px;margin-left:-450px;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(254,212,115,.35),rgba(151,135,255,.25) 50%,rgba(151,135,255,0) 100%)}
+.bokeh{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.bokeh i{position:absolute;border-radius:50%;filter:blur(18px);opacity:.2;background:var(--c);animation:drift var(--t) ease-in-out infinite alternate}
+@keyframes drift{to{translate:var(--dx) var(--dy)}}
+#snow{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.garland{position:absolute;top:0;left:0;right:0;height:96px;pointer-events:none;z-index:1}
+.garland svg{position:absolute;left:0;top:0}
+.bulb{position:absolute;width:12px;height:12px;border-radius:50%;transform:translate(-50%,-1px);
+  background:var(--c);box-shadow:0 0 14px 4px var(--c);animation:lighton .5s var(--on,0s) both,twinkle var(--t,1.6s) ease-in-out calc(var(--on,0s) + .5s) infinite}
+.bulb::before{content:"";position:absolute;left:4px;top:-4px;width:4px;height:5px;background:#07003a;border-radius:1px}
+@keyframes lighton{from{opacity:.12;box-shadow:none;filter:grayscale(1)}}
+@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.45;box-shadow:0 0 5px 1px var(--c)}}
+.drifts{position:absolute;left:0;right:0;bottom:0;height:96px;pointer-events:none;z-index:1}
+.drifts svg{width:100%;height:100%;display:block}
+.bar{position:absolute;bottom:14px;left:20px;right:20px;display:flex;justify-content:space-between;align-items:center;z-index:3;font-size:13px;font-weight:700;color:var(--ink)}
+.bar .brand{opacity:.8}
+.bar .right{display:flex;align-items:center;gap:10px}
+.bar .skip{text-decoration:none;border-bottom:1.5px solid rgba(12,1,83,.35)}
+.seg{display:inline-flex;border-radius:99px;padding:3px;gap:2px;background:rgba(12,1,83,.1)}
+.seg button{font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px;letter-spacing:.04em;opacity:.65}
+.seg button[aria-pressed="true"]{background:var(--night);color:#fff;opacity:1}
+@media (max-width:520px){.bar .brand{display:none}.bar{justify-content:flex-end}}
+.intro{position:relative;z-index:2;text-align:center;padding:0 20px;margin-top:64px}
+.kick{font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.intro h1{font-weight:900;font-size:clamp(40px,6.6vw,84px);line-height:.95;letter-spacing:-.04em;margin:14px 0 14px}
+.intro h1 em,.gs-copy h2 em{font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:-.02em;
+  background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+.intro p{font-size:clamp(15px,1.5vw,18px);opacity:.88;max-width:30em;margin:0 auto;line-height:1.45}
+
+.giftwrap{position:relative;z-index:2;margin-top:clamp(24px,5vh,56px);width:300px;height:280px;display:flex;justify-content:center;align-items:flex-end}
+.dropin{animation:dropin 1.1s cubic-bezier(.3,1.5,.5,1) .25s both}
+@keyframes dropin{from{transform:translateY(-110vh) rotate(-8deg)}}
+.gift{position:relative;font-size:var(--gs,17px);width:16em;height:14em;cursor:pointer;outline:none;
+  animation:wiggle 3.2s ease-in-out 1.6s infinite;transform-origin:50% 100%}
+.gift:focus-visible{outline:3px solid var(--gold);outline-offset:8px;border-radius:12px}
+.gift:hover .g-lid{transform:translateY(-.5em) rotate(-2deg)}
+@keyframes wiggle{0%,62%,100%{transform:rotate(0)}66%{transform:rotate(-4deg)}70%{transform:rotate(4deg)}74%{transform:rotate(-3deg)}78%{transform:rotate(2deg)}82%{transform:rotate(0)}}
+.g-shadow{position:absolute;left:.5em;right:.5em;bottom:-.9em;height:1.6em;border-radius:50%;background:radial-gradient(closest-side,rgba(12,1,83,.45),transparent)}
+.g-box,.g-lid{background-color:var(--purple)}
+.g-box{position:absolute;left:1em;bottom:0;width:14em;height:9.6em;border-radius:.5em;overflow:hidden;
+  background-image:var(--pat-paper),linear-gradient(180deg,#8331ff 0%,#5b1fd0 100%);background-size:4.4em 4.4em,auto;
+  box-shadow:inset 0 -1.2em 1.6em rgba(0,0,0,.25),0 .6em 1.4em rgba(12,1,83,.45),inset 0 0 0 .08em rgba(255,255,255,.1)}
+.rib-v{position:absolute;top:0;bottom:0;left:50%;width:2.3em;transform:translateX(-50%);
+  background:linear-gradient(90deg,#d9a93f,#fed473 25%,#fff3cf 50%,#fed473 75%,#e0b34a)}
+.rib-h{position:absolute;left:0;right:0;top:42%;height:2.1em;
+  background:linear-gradient(180deg,#d9a93f,#fed473 25%,#fff3cf 50%,#fed473 75%,#e0b34a)}
+.g-lid{position:absolute;left:0;bottom:9.2em;width:16em;height:3.3em;border-radius:.45em;z-index:3;
+  background-image:var(--pat-paper),linear-gradient(180deg,#9787ff,#8331ff);background-size:4.4em 4.4em,auto;
+  box-shadow:0 .35em .6em rgba(12,1,83,.4);transition:transform .25s ease}
+.bow{position:absolute;left:50%;bottom:2.8em;width:8.4em;transform:translateX(-50%);z-index:2;filter:drop-shadow(0 .2em .2em rgba(12,1,83,.35))}
+.g-tag{position:absolute;right:-3.4em;top:5.4em;z-index:4;background:var(--pale);color:var(--ink);font-size:.62em;font-weight:700;
+  padding:.7em .9em .7em 1.5em;border-radius:.3em .5em .5em .3em;transform:rotate(11deg);line-height:1.3;box-shadow:0 .3em .6em rgba(12,1,83,.35);
+  clip-path:polygon(.9em 0,100% 0,100% 100%,.9em 100%,0 50%)}
+.g-tag::before{content:"";position:absolute;left:.7em;top:50%;width:.45em;height:.45em;margin-top:-.22em;border-radius:50%;background:var(--night)}
+.g-tag b{display:block;font-family:var(--serif);font-style:italic;font-weight:600;font-size:1.25em;color:var(--purple);white-space:nowrap}
+.hint{position:relative;z-index:2;margin-top:30px;margin-bottom:84px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hint button{background:var(--gold);color:var(--ink);font-weight:800;font-size:16px;padding:14px 26px;border-radius:999px;
+  box-shadow:0 10px 30px rgba(254,212,115,.35);animation:pulse 2s ease-in-out infinite}
+.hint button:hover{background:#ffe29a}
+.hint small{font-size:12.5px;opacity:.85;color:var(--ink);font-weight:600}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.045)}}
+
+.rays{position:absolute;left:50%;bottom:120px;width:620px;height:620px;margin-left:-310px;margin-bottom:-310px;pointer-events:none;
+  opacity:0;transform:scale(.1);transition:opacity .5s,transform .8s cubic-bezier(.2,.9,.3,1)}
+.rays svg{width:100%;height:100%;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.mini{position:absolute;left:50%;bottom:90px;width:108px;height:138px;margin-left:-54px;border-radius:12px;padding:12px;display:flex;flex-direction:column;justify-content:flex-end;
+  opacity:0;transform:translateY(20px) scale(.3);transition:transform .7s cubic-bezier(.2,1.5,.4,1),opacity .3s;box-shadow:0 14px 30px rgba(12,1,83,.4);z-index:1}
+.mini b{font-weight:900;font-size:34px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.mini span{font-size:11.5px;font-weight:700;line-height:1.15;margin-top:6px}
+.mini.m1{background:var(--night);color:var(--white)} .mini.m1 b{color:var(--gold)}
+.mini.m2{background:var(--gold);color:var(--ink)}
+.mini.m3{background:var(--pale);color:var(--ink);width:124px;margin-left:-62px} .mini.m3 b{color:var(--purple);font-size:24px}
+.scene.opened .gift{animation:none}
+.scene.opened .g-lid{transform:translate(-3em,-11em) rotate(-30deg);opacity:0;transition:transform .7s cubic-bezier(.3,.7,.2,1),opacity .4s .45s}
+.scene.opened .rays{opacity:.9;transform:scale(1)}
+.scene.opened .mini{opacity:1}
+.scene.opened .mini.m1{transform:translate(-124px,-150px) rotate(-12deg);transition-delay:.25s}
+.scene.opened .mini.m2{transform:translate(0,-190px) rotate(2deg);transition-delay:.35s}
+.scene.opened .mini.m3{transform:translate(124px,-140px) rotate(12deg);transition-delay:.45s}
+.scene.opened .hint,.scene.opened .intro{opacity:.15;transition:opacity .5s}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:9}
+@media (max-height:740px){
+  .intro{margin-top:78px} .intro h1{font-size:clamp(34px,5.6vw,60px);margin:8px 0 10px} .intro p{font-size:14.5px}
+  .giftwrap{height:200px;margin-top:10px} .gift{--gs:12.5px} .hint{margin-top:14px;margin-bottom:96px} .hint small{display:none}
+  .garland{height:70px} .rays{bottom:90px}
+}
+
+/* ───────── story ───────── */
+.storywrap{position:fixed;inset:0;z-index:10;display:flex;align-items:center;justify-content:center;
+  background:rgba(12,1,83,.8);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);opacity:0;visibility:hidden;transition:opacity .45s,visibility .45s}
+.storywrap.on{opacity:1;visibility:visible}
+.story{--H:min(92vh,880px);height:var(--H);width:calc(var(--H)*9/16);max-width:100vw;position:relative;border-radius:22px;overflow:hidden;
+  container-type:size;transform:scale(.6) translateY(30%);transition:transform .6s cubic-bezier(.2,.9,.25,1);box-shadow:0 40px 100px rgba(5,0,40,.7),0 0 0 1px rgba(255,255,255,.06);
+  user-select:none;-webkit-user-select:none;touch-action:manipulation}
+.storywrap.on .story{transform:none}
+.side{position:absolute;top:50%;margin-top:-24px;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;z-index:2;font-size:22px}
+.side:hover{background:rgba(255,255,255,.22)}
+.side.prev{right:calc(50% + var(--sw)/2 + 20px)} .side.next{left:calc(50% + var(--sw)/2 + 20px)}
+@media (max-width:640px){
+  .story{--H:100dvh;width:100vw;height:100dvh;border-radius:0}
+  .side{display:none}
+}
+#ssnow{position:absolute;inset:0;width:100%;height:100%;z-index:1;pointer-events:none}
+.bars{position:absolute;top:3cqw;left:3.6cqw;right:3.6cqw;display:flex;gap:1cqw;z-index:6}
+.pb{flex:1;height:.75cqw;min-height:3px;border-radius:9px;background:rgba(255,255,255,.3);overflow:hidden}
+.pb i{display:block;height:100%;width:0;background:#fff;border-radius:9px}
+.shead{position:absolute;top:6.4cqw;left:4.4cqw;right:3cqw;display:flex;align-items:center;gap:1.6cqw;z-index:6;font-size:3.3cqw;font-weight:700}
+.stmark{height:4.4cqw;width:auto;display:block;margin-right:1.2cqw}
+.stmark.dk{display:none}
+.shead .sp{flex:1}
+.shead .ttl{white-space:nowrap;opacity:.85}
+@container (max-width:380px){.shead .ttl{display:none}}
+.shead .seg{background:rgba(255,255,255,.14);padding:.6cqw}
+.shead .seg button{font-size:2.8cqw;padding:1cqw 2cqw}
+.shead .seg button[aria-pressed="true"]{background:#fff;color:var(--ink)}
+.shead > button{width:8.4cqw;height:8.4cqw;border-radius:50%;display:grid;place-items:center;font-size:4cqw}
+.shead > button:hover{background:rgba(255,255,255,.14)}
+.story.light .pb{background:rgba(12,1,83,.16)} .story.light .pb i{background:var(--ink)}
+.story.light .shead{color:var(--ink)}
+.story.light .shead .seg{background:rgba(12,1,83,.1)}
+.story.light .shead .seg button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.story.light .stmark.lt{display:none} .story.light .stmark.dk{display:block}
+.taps{position:absolute;inset:0;z-index:1}
+
+.card{position:absolute;inset:0;padding:19cqw 7.5cqw 8cqw;display:flex;flex-direction:column;overflow:hidden;
+  opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s;pointer-events:none}
+.card.on{opacity:1;visibility:visible}
+.card a,.card button{pointer-events:auto}
+.card > *{position:relative;z-index:2}
+.card > .deco{position:absolute;inset:0;z-index:0;pointer-events:none}
+.card::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:var(--pat);background-size:var(--ps,24cqw);opacity:var(--po,.14)}
+.bg-night{background:radial-gradient(70% 55% at 85% 4%,rgba(151,135,255,.45),transparent 62%),radial-gradient(60% 50% at 6% 100%,rgba(131,49,255,.4),transparent 70%),linear-gradient(180deg,#160a6b,#0c0153);color:var(--white);--pat:var(--pat-snow);--po:.12}
+.bg-violet{background:radial-gradient(80% 60% at 100% 0%,rgba(254,212,115,.26),transparent 60%),linear-gradient(170deg,#8331ff 0%,#5b1fd0 100%);color:var(--white);--pat:var(--pat-snow);--po:.16}
+.bg-pale{background:var(--pale);color:var(--ink);--pat:var(--pat-snowv);--po:.55;--ps:30cqw}
+.bg-gold{background:linear-gradient(172deg,#ffe29a 0%,#fed473 50%,#f3cc7a 100%);color:var(--ink);--pat:var(--pat-snoww);--po:.4}
+.lbl{font-size:3.4cqw;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+.h{font-weight:900;font-size:10.4cqw;line-height:.98;letter-spacing:-.04em}
+html:lang(ko) .h,html:lang(ja) .h{line-height:1.12;letter-spacing:-.03em}
+.h em,.p em{font-family:var(--serif);font-style:italic;font-weight:600;letter-spacing:-.01em}
+.p{font-size:4.5cqw;line-height:1.36;font-weight:500}
+html:lang(ko) .p,html:lang(ja) .p{line-height:1.5}
+.giant{font-weight:900;line-height:.78;letter-spacing:-.07em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.gtxt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.05em}
+.chip{display:inline-flex;align-items:center;gap:1.4cqw;font-weight:800;font-size:3.6cqw;padding:1.6cqw 3cqw;border-radius:99px}
+.src{font-size:2.9cqw;opacity:.72;line-height:1.38}
+.mt1{margin-top:3cqw}.mt2{margin-top:5cqw}.mt3{margin-top:8cqw}.auto{margin-top:auto}
+.card.on .rv{animation:rise .75s cubic-bezier(.2,.85,.2,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes rise{from{opacity:0;transform:translateY(7cqw)}}
+.card.on .pop{animation:pop .8s cubic-bezier(.2,1.6,.4,1) both;animation-delay:calc(var(--d,0)*1ms)}
+@keyframes pop{from{opacity:0;transform:scale(.4) rotate(-8deg)}}
+.spinme{animation:spin 30s linear infinite}
+.float{animation:float 5s ease-in-out infinite}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -1.6cqw}}
+
+.c1 .h{font-size:11.2cqw}
+.c1 .tagline{font-size:4.6cqw;line-height:1.4;font-weight:600;color:var(--pale)}
+.c1 .tagline b{color:var(--gold)}
+.rows{list-style:none;margin-top:4.4cqw;display:flex;flex-direction:column;gap:2.8cqw}
+.rows li{display:flex;align-items:baseline;gap:4cqw;border-top:.35cqw solid rgba(255,255,255,.18);padding-top:2.6cqw}
+.rows .n{font-weight:900;font-size:11.5cqw;line-height:.8;letter-spacing:-.05em;color:var(--gold);width:22cqw;flex:none;font-variant-numeric:tabular-nums}
+.rows li > span:last-child{font-size:3.9cqw;line-height:1.3;font-weight:600}
+.want{margin-top:4cqw;border-radius:3cqw;padding:3cqw 3.6cqw;background:rgba(255,255,255,.1);font-size:3.7cqw;line-height:1.4;font-weight:600}
+.want b{color:var(--gold)}
+.ideas{list-style:none;margin-top:5cqw;display:flex;flex-direction:column}
+.ideas li{display:flex;align-items:baseline;gap:3cqw;padding:3.1cqw 0;border-top:.35cqw solid rgba(12,1,83,.14)}
+.ideas li:last-child{border-bottom:.35cqw solid rgba(12,1,83,.14)}
+.ideas .n{font-weight:900;font-size:4cqw;color:var(--purple);width:6cqw;flex:none}
+.ideas b{flex:1;font-weight:800;font-size:4.3cqw;line-height:1.18;letter-spacing:-.01em}
+.ideas i{font-style:normal;font-weight:800;font-size:3.1cqw;white-space:nowrap;background:var(--night);color:var(--gold);padding:1cqw 2.2cqw;border-radius:99px}
+.phone{position:absolute;z-index:1;width:38cqw;right:-7cqw;bottom:-24cqw;transform:rotate(-7deg);filter:drop-shadow(0 4cqw 6cqw rgba(5,0,40,.5))}
+@container (max-aspect-ratio:1/2){.phone{width:44cqw!important;right:-4cqw;bottom:-14cqw!important}}
+.c4 .phone{width:33cqw!important;bottom:-34cqw!important;right:-5cqw}
+.plans{list-style:none;margin-top:4cqw;display:flex;flex-direction:column;gap:1.6cqw}
+.plans li{display:flex;justify-content:space-between;align-items:baseline;gap:3cqw;font-size:3.9cqw;font-weight:600;border-top:.3cqw solid rgba(255,255,255,.22);padding-top:1.8cqw}
+.plans li b{font-weight:800;white-space:nowrap}
+.plans li small{opacity:.75;font-weight:600;font-size:3.2cqw;margin-left:1.4cqw}
+.quote{font-family:var(--serif);font-style:italic;font-weight:600;font-size:5.4cqw;line-height:1.22}
+.quote.cjk{font-family:var(--sans);font-style:normal;font-weight:700;font-size:4.9cqw;line-height:1.45;letter-spacing:-.01em}
+.qtr{font-size:3.5cqw;line-height:1.35;font-weight:600;opacity:.85;margin-top:1.2cqw}
+.qby{font-size:3.1cqw;font-weight:700;opacity:.7;margin-top:1.2cqw}
+.btns{display:flex;flex-direction:column;gap:2.6cqw;margin-top:6cqw}
+.btn{display:flex;justify-content:space-between;align-items:center;text-decoration:none;font-weight:800;font-size:4.3cqw;padding:3.4cqw 5cqw;border-radius:99px;background:var(--gold);color:var(--ink)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 .5cqw rgba(255,255,255,.55)}
+.btn:hover{transform:translateY(-.4cqw)}
+.replay{font-size:3.4cqw;font-weight:700;opacity:.85;text-decoration:underline;margin-top:4cqw;align-self:flex-start}
+.string{display:block;width:calc(100% + 15cqw);height:9cqw;margin:0 -7.5cqw;margin-top:auto;margin-bottom:2cqw;overflow:visible;flex:none}
+
+@media (prefers-reduced-motion:reduce){
+  .gift,.hint button,.bulb,.spinme,.float,.rays svg,.bokeh i,.dropin{animation:none!important}
+}
+
+/* ───────── GIF stage (?gif, ?gif&sq): every motion on one 6.4 s loop ───────── */
+#gifStage{display:none}
+body.gifmode{background:#000}
+body.gifmode > *:not(#gifStage){display:none!important}
+body.gifmode #gifStage{display:block;position:fixed;left:0;top:0;width:600px;height:400px;overflow:hidden;
+  background:linear-gradient(180deg,#0c0153 0%,#160a6b 42%,#3a1fa8 70%,#675deb 88%,#9787ff 100%);font-family:var(--sans);color:var(--white)}
+body.gifmode.sq #gifStage{height:600px}
+#gifStage *{animation-duration:6.4s;animation-iteration-count:infinite;animation-timing-function:linear}
+.gs-glow{position:absolute;left:472px;bottom:10px;width:520px;height:300px;margin-left:-260px;background:radial-gradient(closest-side,rgba(254,212,115,.4),rgba(151,135,255,.25) 50%,rgba(151,135,255,0))}
+body.sq .gs-glow{left:300px;width:640px;height:340px;margin-left:-320px}
+.gs-flake{position:absolute;top:-8px;width:var(--s);height:var(--s);border-radius:50%;background:var(--c);opacity:var(--o);animation-name:gsfall!important;animation-duration:var(--du)!important}
+@keyframes gsfall{0%{transform:translate(0,0)}100%{transform:translate(var(--dx),var(--fall))}}
+.gs-garland{position:absolute;inset:0 0 auto 0;height:70px;z-index:1}
+.gs-garland svg{position:absolute;left:0;top:0}
+.gs-bulb{position:absolute;width:9px;height:9px;border-radius:50%;transform:translate(-50%,-1px);background:var(--c);box-shadow:0 0 10px 3px var(--c);
+  animation-name:gstw!important;animation-duration:1.6s!important;animation-delay:var(--dl)!important;animation-timing-function:ease-in-out!important}
+@keyframes gstw{0%,100%{opacity:1}50%{opacity:.45}}
+.gs-drifts{position:absolute;left:0;right:0;bottom:0;height:56px;z-index:1}
+.gs-drifts svg{width:100%;height:100%;display:block}
+.gs-logo{position:absolute;left:38px;top:62px;height:20px;z-index:2}
+.gs-copy{position:absolute;left:38px;top:98px;width:320px;z-index:2}
+.gs-copy .k{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.gs-copy h2{font-weight:900;font-size:46px;line-height:.93;letter-spacing:-.04em;margin:12px 0 12px}
+.gs-copy p{font-size:14.5px;line-height:1.4;opacity:.9}
+.gs-pill{display:inline-block;margin-top:16px;background:var(--gold);color:var(--ink);font-weight:800;font-size:14.5px;padding:11px 20px;border-radius:99px;box-shadow:0 8px 22px rgba(254,212,115,.3);
+  animation-name:gspulse!important;animation-duration:1.6s!important;animation-timing-function:ease-in-out!important}
+@keyframes gspulse{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.gs-from{position:absolute;left:38px;bottom:15px;font-size:11px;font-weight:800;color:var(--ink);letter-spacing:.02em;z-index:2}
+.gs-gw{position:absolute;left:392px;bottom:46px;width:160px;height:140px;z-index:2}
+body.sq .gs-logo{left:50%;margin-left:-33px;top:42px;height:20px}
+body.sq .gs-copy{left:0;right:0;top:82px;width:auto;text-align:center}
+body.sq .gs-copy h2{font-size:52px;margin:12px 0 10px}
+body.sq .gs-copy p{max-width:500px;margin:0 auto}
+body.sq .gs-pill{margin-top:14px}
+body.sq .gs-gw{left:220px;bottom:62px}
+body.sq .gs-from{left:0;right:0;text-align:center;bottom:14px}
+.gs-gw .gift{--gs:10px;animation:gswig 6.4s linear infinite}
+@keyframes gswig{0%,8.59%{transform:rotate(0)}10.16%{transform:rotate(-4deg)}11.72%{transform:rotate(4deg)}13.28%{transform:rotate(-3deg)}14.84%{transform:rotate(2deg)}16.41%,21.09%{transform:rotate(0)}22.66%{transform:rotate(-3deg)}24.22%{transform:rotate(3deg)}25.78%,100%{transform:rotate(0)}}
+.gs-gw .g-lid{animation-name:gslid!important;transition:none}
+@keyframes gslid{
+  0%,29.69%{transform:none;opacity:1;animation-timing-function:cubic-bezier(.3,.7,.2,1)}
+  38.28%{transform:translate(-50px,-120px) rotate(-30deg);opacity:1}
+  42.19%,89.06%{transform:translate(-56px,-140px) rotate(-34deg);opacity:0}
+  89.84%{transform:translate(0,-90px);opacity:0;animation-timing-function:cubic-bezier(.5,0,.75,0)}
+  90.63%{opacity:1}
+  94.53%{transform:translate(0,0)}
+  96.09%{transform:translate(0,-6px)}
+  97.66%,100%{transform:none;opacity:1}}
+.gs-gw .g-tag{font-size:.6em}
+.gs-rays{position:absolute;left:80px;top:40px;width:420px;height:420px;margin:-210px 0 0 -210px;animation-name:gsrays!important}
+@keyframes gsrays{0%,29.69%{opacity:0;transform:scale(.1) rotate(0)}36.72%{opacity:.85;transform:scale(1) rotate(6deg)}89.06%{opacity:.85;transform:scale(1) rotate(40deg)}93.75%,100%{opacity:0;transform:scale(.2) rotate(46deg)}}
+.gs-card{position:absolute;left:50%;bottom:40px;width:78px;height:100px;margin-left:-39px;border-radius:9px;padding:9px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 10px 22px rgba(12,1,83,.45);opacity:0}
+.gs-card b{font-weight:900;font-size:30px;line-height:.9;letter-spacing:-.04em;white-space:nowrap}
+.gs-card span{font-size:9px;font-weight:800;line-height:1.15;margin-top:4px}
+.gs-c1{background:var(--night);color:var(--white);animation-name:gsc1!important} .gs-c1 b{color:var(--gold);font-size:24px}
+.gs-c2{background:var(--gold);color:var(--ink);animation-name:gsc2!important}
+.gs-c3{background:var(--pale);color:var(--ink);animation-name:gsc3!important;width:88px;margin-left:-44px} .gs-c3 b{color:var(--purple);font-size:16px}
+@keyframes gsc1{0%,31.25%{opacity:0;transform:translateY(10px) scale(.3)}32%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}40.63%,85.94%{opacity:1;transform:translate(-80px,-112px) rotate(-12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc2{0%,33.59%{opacity:0;transform:translateY(10px) scale(.3)}34.4%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}42.97%,85.94%{opacity:1;transform:translate(0,-142px) rotate(2deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+@keyframes gsc3{0%,35.94%{opacity:0;transform:translateY(10px) scale(.3)}36.7%{opacity:1;animation-timing-function:cubic-bezier(.2,1.5,.4,1)}45.31%,85.94%{opacity:1;transform:translate(76px,-104px) rotate(12deg)}91.41%,100%{opacity:0;transform:translateY(10px) scale(.3)}}
+.gs-conf{position:absolute;left:80px;top:46px;width:var(--w);height:var(--h);background:var(--c);border-radius:1px;opacity:0;animation-name:gsconf!important}
+@keyframes gsconf{0%,30.47%{opacity:0;transform:translate(0,0) rotate(0)}31.2%{opacity:1;animation-timing-function:cubic-bezier(.1,.7,.3,1)}
+  42.19%{transform:translate(var(--x),var(--y)) rotate(calc(var(--r)*.4));animation-timing-function:cubic-bezier(.5,0,.8,.6)}
+  84.38%{opacity:1}87.5%,100%{opacity:0;transform:translate(calc(var(--x)*1.35),calc(var(--y) + 290px)) rotate(var(--r))}}
+</style>
+</head>
+<body>
+
+<!-- ───────── the gift ───────── -->
+<main class="scene" id="scene">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="bokeh" id="bokeh" aria-hidden="true"></div>
+  <canvas id="snow" aria-hidden="true"></canvas>
+  <div class="garland" id="garland" aria-hidden="true"></div>
+  <div class="intro">
+    <div class="kick">To Epop · from Adapty</div>
+    <h1 data-k="h1"></h1>
+    <p data-k="introP"></p>
+  </div>
+  <div class="giftwrap">
+    <div class="rays" aria-hidden="true"><svg viewBox="-100 -100 200 200" id="raysSvg"></svg></div>
+    <div class="mini m1" aria-hidden="true"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="mini m2" aria-hidden="true"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="mini m3" aria-hidden="true"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div class="dropin">
+    <div class="gift" id="gift" role="button" tabindex="0" aria-label="Open the gift">
+      <div class="g-shadow"></div>
+      <div class="g-box"><i class="rib-h"></i><i class="rib-v"></i></div>
+      <div class="g-lid"><i class="rib-v"></i>
+        <svg class="bow" viewBox="0 0 120 72" aria-hidden="true">
+          <defs><linearGradient id="bg1" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#FFF3CF"/><stop offset=".5" stop-color="#FED473"/><stop offset="1" stop-color="#D9A93F"/></linearGradient></defs>
+          <path d="M57 54 L40 72 L49 72 L60 58 Z M63 54 L80 72 L71 72 L60 58 Z" fill="#D9A93F"/>
+          <path d="M60 50 C34 6 2 14 10 42 C16 62 44 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C86 6 118 14 110 42 C104 62 76 60 60 50 Z" fill="url(#bg1)"/>
+          <path d="M60 50 C42 26 24 24 22 38" stroke="#B8862B" stroke-width="2.5" fill="none" opacity=".6"/>
+          <path d="M60 50 C78 26 96 24 98 38" stroke="#B8862B" stroke-width="2.5" fill="none" opacity=".6"/>
+          <ellipse cx="60" cy="51" rx="10" ry="9" fill="#FED473" stroke="#B8862B" stroke-width="2"/>
+        </svg>
+      </div>
+      <div class="g-tag"><b>To: Epop</b>From: Adapty</div>
+    </div>
+    </div>
+  </div>
+  <div class="hint">
+    <button id="openBtn" data-k="openBtn"></button>
+    <small data-k="openSmall"></small>
+  </div>
+  <div class="drifts" aria-hidden="true"><svg viewBox="0 0 1000 96" preserveAspectRatio="none">
+    <path d="M0 40 C 90 18, 170 46, 260 30 S 430 12, 520 34 S 700 50, 790 26 S 940 20, 1000 32 L1000 96 L0 96 Z" fill="#d9d3ff"/>
+    <path d="M0 54 C 120 32, 230 62, 350 46 S 560 32, 680 52 S 880 40, 1000 48 L1000 96 L0 96 Z" fill="#f6f5f9"/>
+  </svg></div>
+  <div class="bar">
+    <span class="brand" data-k="brand"></span>
+    <span class="right">
+      <span class="seg" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="ko">KO</button><button data-lang="ja">JA</button></span>
+      <a class="skip" href="./" data-k="skip"></a>
+    </span>
+  </div>
+</main>
+<canvas id="confetti" aria-hidden="true"></canvas>
+
+<!-- ───────── the story ───────── -->
+<div class="storywrap" id="wrap" aria-hidden="true">
+  <button class="side prev" id="sPrev" aria-label="Previous card">‹</button>
+  <div class="story" id="story" role="region" aria-label="Epop Wrapped 2026">
+    <div class="bars" id="bars"></div>
+    <div class="shead">
+      <img class="stmark lt" src="assets/wrapped/epop-logo-light.svg" alt="Epop"><img class="stmark dk" src="assets/wrapped/epop-logo-dark.svg" alt="">
+      <span class="ttl">Wrapped 2026</span><span class="sp"></span>
+      <span class="seg" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="ko">KO</button><button data-lang="ja">JA</button></span>
+      <button id="pauseBtn" aria-label="Pause">❚❚</button>
+      <button id="closeBtn" aria-label="Close">✕</button>
+    </div>
+    <div class="taps" id="taps"></div>
+
+    <!-- 1 · intro -->
+    <section class="card bg-night c1" data-ms="6500">
+      <div class="lbl rv" style="color:var(--gold)">Epop Wrapped · 2026</div>
+      <div class="h mt2 rv" style="--d:120;max-width:70cqw" data-k="c1h"></div>
+      <div class="tagline mt2 rv" style="--d:260;max-width:56cqw" data-k="c1t"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/do-b.png" alt="">
+    </section>
+
+    <!-- 2 · what learners love -->
+    <section class="card bg-violet" data-ms="9000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c2l"></div>
+      <div class="giant mt2 pop" style="font-size:34cqw;--d:150"><span class="gtxt" data-count="4.7" data-dec="1">4.7</span><span style="color:var(--gold);font-size:.55em;vertical-align:.5em;letter-spacing:0">★</span></div>
+      <div class="p mt1 rv" style="--d:300" data-k="c2p"></div>
+      <div class="quote cjk mt3 rv" lang="ko" style="--d:450">“이거 한달하고서 미국인 쌤이랑 수업했는데 그날따라 말이 잘돼서 감동감동”</div>
+      <div class="qtr rv" style="--d:480" data-k="q1t"></div>
+      <div class="qby rv" style="--d:500" data-k="q1by"></div>
+      <div class="quote cjk mt2 rv" lang="ja" style="--d:560">“友人とのやりとりで「これアプリでやったやつだ！」ということが何度かありました。”</div>
+      <div class="qtr rv" style="--d:590" data-k="q2t"></div>
+      <div class="qby rv" style="--d:620" data-k="q2by"></div>
+      <div class="p auto rv" style="--d:760;font-weight:700;padding-top:3cqw;font-size:4.1cqw" data-k="c2e"></div>
+    </section>
+
+    <!-- 3 · what the year said -->
+    <section class="card bg-night" data-ms="10000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c3l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c3h"></div>
+      <ol class="rows">
+        <li class="rv" style="--d:250"><span class="n" data-count="110">110</span><span data-k="c3a"></span></li>
+        <li class="rv" style="--d:400"><span class="n" data-count="41">41</span><span data-k="c3b"></span></li>
+        <li class="rv" style="--d:550"><span class="n" data-count="38">38</span><span data-k="c3c"></span></li>
+      </ol>
+      <div class="want rv" style="--d:650" data-k="c3w"></div>
+      <div class="src auto rv" style="--d:750" data-k="c3s"></div>
+    </section>
+
+    <!-- 4 · first launch: the level check they love -->
+    <section class="card bg-pale c4" data-ms="9500" data-light>
+      <div class="lbl rv" style="color:var(--purple)" data-k="c4l"></div>
+      <div class="giant mt2 pop" style="font-size:36cqw;color:var(--purple);--d:150" data-count="11">11</div>
+      <div class="h rv" style="--d:250;font-size:7.6cqw;max-width:62cqw" data-k="c4h"></div>
+      <div class="quote cjk mt2 rv" lang="ko" style="--d:380;max-width:56cqw;color:var(--purple)">“내 단어 능력이 생각보다 좋다”</div>
+      <div class="qtr rv" style="--d:410;max-width:56cqw" data-k="c4q"></div>
+      <div class="p mt2 rv" style="--d:500;max-width:54cqw;font-size:3.9cqw" data-k="c4p"></div>
+      <div class="src auto rv" style="--d:650;max-width:52cqw" data-k="c4s"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/do-c.png" alt="">
+    </section>
+
+    <!-- 5 · prices -->
+    <section class="card bg-violet" data-ms="9500">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c5l"></div>
+      <ul class="plans rv" style="--d:100">
+        <li><span data-k="p1"></span><b>$99.99<small data-k="p1s"></small></b></li>
+        <li><span data-k="p2"></span><b>$14.99</b></li>
+        <li><span data-k="p3"></span><b>¥11,900 · ¥1,980</b></li>
+        <li><span data-k="p4"></span><b>₩119,000 · ₩19,500</b></li>
+      </ul>
+      <div class="giant mt3 pop" style="font-size:30cqw;--d:250"><span class="gtxt" data-count="44">44</span><span class="gtxt" style="font-size:.5em">%</span></div>
+      <div class="h rv" style="--d:350;font-size:7cqw" data-k="c5h"></div>
+      <div class="p mt2 rv" style="--d:450;font-size:3.9cqw" data-k="c5p"></div>
+      <div class="mt2 rv" style="--d:550"><span class="chip" style="background:var(--gold);color:var(--ink)" data-k="i5c"></span></div>
+      <div class="src auto rv" style="--d:650" data-k="c5s"></div>
+    </section>
+
+    <!-- 6 · five ideas -->
+    <section class="card bg-pale" data-ms="9500" data-light>
+      <div class="lbl rv" style="color:var(--purple)" data-k="c6l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c6h"></div>
+      <ol class="ideas">
+        <li class="rv" style="--d:250"><span class="n">01</span><b data-k="i1"></b><i>+5–10%</i></li>
+        <li class="rv" style="--d:350"><span class="n">02</span><b data-k="i2"></b><i>+5–10%</i></li>
+        <li class="rv" style="--d:450"><span class="n">03</span><b data-k="i3"></b><i>+10–20%</i></li>
+        <li class="rv" style="--d:550"><span class="n">04</span><b data-k="i4"></b><i>+5–15%</i></li>
+        <li class="rv" style="--d:650"><span class="n">05</span><b data-k="i5"></b><i data-k="i5r"></i></li>
+      </ol>
+      <div class="src auto rv" style="--d:800" data-k="c6s"></div>
+    </section>
+
+    <!-- 7 · biggest gift: a first win before any price -->
+    <section class="card bg-night" data-ms="8000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c7l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.2cqw;max-width:74cqw" data-k="c7h"></div>
+      <div class="giant mt2 pop" style="font-size:17.5cqw;--d:250;letter-spacing:-.05em"><span class="gtxt">+10–20%</span></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="purch"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:54cqw;font-size:4.1cqw" data-k="c7p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/do-b.png" alt="">
+    </section>
+
+    <!-- 8 · one more idea: the paywall that names what they did -->
+    <section class="card bg-violet" data-ms="8000">
+      <div class="lbl rv" style="color:var(--gold)" data-k="c8l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:9.2cqw;max-width:74cqw" data-k="c8h"></div>
+      <div class="giant mt2 pop" style="font-size:17.5cqw;color:var(--gold);--d:250;letter-spacing:-.05em">+5–15%</div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="purch"></div>
+      <div class="p mt2 rv" style="--d:450;max-width:54cqw;font-size:4.1cqw" data-k="c8p"></div>
+      <img class="phone float rv" style="--d:300" src="assets/hero/paywall-a.png" alt="">
+    </section>
+
+    <!-- 9 · timing: the new year and spring -->
+    <section class="card bg-gold" data-ms="10000" data-light>
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:70cqw;opacity:.22"><g class="spinme burst" fill="#fff"></g></svg>
+      <div class="lbl rv" style="color:var(--purple)" data-k="c9l"></div>
+      <div class="giant mt2 pop" style="font-size:12.5cqw;color:var(--purple);--d:150;letter-spacing:-.04em" data-k="c9g"></div>
+      <div class="h mt2 rv" style="--d:250;font-size:8cqw" data-k="c9h"></div>
+      <div class="p mt2 rv" style="--d:400;font-size:4.1cqw" data-k="c9p"></div>
+      <div class="quote cjk mt2 rv" lang="ja" style="--d:520;font-size:4.4cqw;color:var(--purple)">“年間プラン課金して2026年は学習頑張るって決めた”</div>
+      <div class="qtr rv" style="--d:550" data-k="c9q"></div>
+      <div class="src auto rv" style="--d:650;opacity:.8" data-k="c9s"></div>
+    </section>
+
+    <!-- 10 · outcome -->
+    <section class="card bg-night" data-ms="8000">
+      <svg class="deco" viewBox="-50 -50 100 100" style="width:160cqw;height:160cqw;left:-30cqw;top:60cqw;opacity:.1"><g class="spinme burst" fill="#FED473"></g></svg>
+      <div class="lbl rv" style="color:var(--gold)" data-k="c10l"></div>
+      <div class="h mt1 rv" style="--d:100" data-k="c10h"></div>
+      <div class="giant mt3 pop" style="font-size:19cqw;--d:250;letter-spacing:-.05em"><span class="gtxt">+10–20%</span></div>
+      <div class="p rv" style="--d:300;font-weight:800" data-k="purch"></div>
+      <div class="giant mt2 pop" style="font-size:13cqw;--d:350;letter-spacing:-.05em;color:var(--lav)">+5–10%</div>
+      <div class="p rv" style="--d:400;font-weight:800" data-k="arpu"></div>
+      <div class="p mt3 rv" style="--d:450;max-width:72cqw" data-k="c10p"></div>
+      <div class="src auto rv" style="--d:600;opacity:.8" data-k="c10s"></div>
+    </section>
+
+    <!-- 11 · end -->
+    <section class="card bg-violet" data-ms="12000" data-end>
+      <div class="lbl rv" style="color:var(--gold)" data-k="c11l"></div>
+      <div class="h mt1 rv" style="--d:100;font-size:10.2cqw" data-k="c11h"></div>
+      <div class="p mt2 rv" style="--d:250" data-k="c11p"></div>
+      <div class="btns rv" style="--d:400;margin-top:5cqw">
+        <a class="btn" data-href="proto" href="./?view=proto"><span data-k="b1"></span><span>→</span></a>
+        <a class="btn ghost" href="./"><span data-k="b2"></span><span>→</span></a>
+        <a class="btn ghost" href="https://adapty.io/schedule-demo/" target="_blank" rel="noopener"><span data-k="b3"></span><span>↗</span></a>
+      </div>
+      <button class="replay rv" style="--d:500" id="replay" data-k="replay"></button>
+      <svg class="string rv" id="endString" style="--d:550" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <div class="src mt1 rv" style="--d:600" data-k="c11s"></div>
+    </section>
+    <canvas id="ssnow" aria-hidden="true"></canvas>
+  </div>
+  <button class="side next" id="sNext" aria-label="Next card">›</button>
+</div>
+
+<!-- ───────── GIF stage (only with ?gif) ───────── -->
+<div id="gifStage" aria-hidden="true">
+  <div class="gs-glow"></div>
+  <div id="gsSnow"></div>
+  <div class="gs-garland" id="gsGarland"></div>
+  <img class="gs-logo" src="assets/wrapped/epop-logo-light.svg" alt="">
+  <div class="gs-copy">
+    <div class="k">To Epop · from Adapty</div>
+    <h2 data-k="h1"></h2>
+    <p data-k="gifP"></p>
+    <div class="gs-pill" data-k="gifPill"></div>
+  </div>
+  <div class="gs-gw" id="gsGw">
+    <div class="gs-rays"><svg viewBox="-100 -100 200 200" width="420" height="420" id="gsRaysSvg"></svg></div>
+    <div class="gs-card gs-c1"><b data-k="mini1n"></b><span data-k="mini1"></span></div>
+    <div class="gs-card gs-c2"><b data-k="mini2n"></b><span data-k="mini2"></span></div>
+    <div class="gs-card gs-c3"><b data-k="mini3n"></b><span data-k="mini3"></span></div>
+    <div id="gsGiftSlot"></div>
+  </div>
+  <div class="gs-drifts"><svg viewBox="0 0 600 56" preserveAspectRatio="none">
+    <path d="M0 22 C 60 10, 110 28, 170 18 S 280 6, 340 20 S 460 30, 520 16 S 580 12, 600 20 L600 56 L0 56 Z" fill="#d9d3ff"/>
+    <path d="M0 32 C 80 18, 150 38, 230 28 S 360 18, 440 32 S 560 24, 600 30 L600 56 L0 56 Z" fill="#f6f5f9"/>
+  </svg></div>
+  <div class="gs-from" data-k="brand"></div>
+</div>
+
+<script>
+(() => {
+const Q = new URLSearchParams(location.search);
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} } };
+const COLORS = ['#FED473','#9787FF','#8331FF','#FFFFFF','#44C7FF','#FEB6BB','#E7FEBA'];
+const LIGHTS = ['#FED473','#44C7FF','#FFFFFF','#FEB6BB','#E7FEBA'];
+
+/* ───── words: EN, then our Korean and Japanese (for a native read) ───── */
+const T = {
+en: {
+  brand:'Adapty · Holiday growth audit', skip:'Skip to the audit',
+  h1:'Your 2026, <em>wrapped.</em>',
+  introP:'A year of reviews, your plans and five ideas for 2027 inside. Open the box: it takes a minute.',
+  openBtn:'Open your gift', openSmall:'Tap the box · 11 cards · about a minute',
+  mini1n:'4.7★', mini1:'from 54,260 ratings in Korea', mini2n:'5', mini2:'ideas for 2027', mini3n:'+10–20%', mini3:'purchases',
+  gifP:'What learners say, what your plans show and five ideas for 2027.', gifPill:'Open your gift →',
+  c1h:'We spent 2026 with your app.', c1t:'<b>698 reviews</b> from Korea, Japan and the US, your prices and your first lesson. Here’s what we learned, and five ideas for 2027.',
+  c2l:'What learners love', c2p:'<b>54,260 ratings</b> in Korea. 4.4 from 5,582 in Japan, 4.7 from 2,535 in the US.',
+  q1t:'“A month in, I had a class with an American teacher and that day the words just came. So moved.”', q1by:'Korea · October 2026 · ★★★★★',
+  q2t:'“Chatting with friends, more than once I thought: we did this one in the app!”', q2by:'Japan · September 2026 · ★★★★★',
+  c2e:'Learners don’t only like Epop. They hear it working in real conversations.',
+  c3l:'Dec 2025 – Dec 2026 · 537 happy reviews', c3h:'What the year <em>said.</em>',
+  c3a:'say it feels like a game, or simply call it fun', c3b:'praise how it brings back what they got wrong, minutes or days later', c3c:'say it’s the first learning app they’ve kept up, often every day',
+  c3w:'<b>Most wanted:</b> more languages to learn (6 reviews) and the 2- and 4-person plans back (5). Two growth ideas, written by your fans.',
+  c3s:'We read all 698 written reviews from 1 Dec 2025 to 1 Dec 2026 (Korea 413, Japan 183, US 102) and counted the 537 four- and five-star ones by reading. Korea’s latest 500 reach back to 4 Aug 2026. One review can count in more than one row.',
+  c4l:'The first lesson', c4h:'reviews love finding out <em>where they stand.</em>',
+  c4q:'“My vocabulary is better than I thought.”',
+  c4p:'The level check is a first win. In 2027, give it to every install before any price, in the words of the ad they came from.',
+  c4s:'Korean App Store reviews that single out the level test or the words-you-know count, Aug–Dec 2026. We haven’t walked your live first launch.',
+  c5l:'Your plans', p1:'12 months, US', p1s:' · $8.33/mo', p2:'1 month, US', p3:'Japan, year · month', p4:'Korea, year · month',
+  c5h:'less a month on the year, in the US.',
+  c5p:'Japan: 50% less (¥11,900 against ¥23,760). Korea: 49% (₩119,000 against ₩234,000). Your plan pages sell the year for less still: ¥9,900 and ₩99,000.',
+  i5c:'Idea 05 · +5–10% ARPU',
+  c5s:'App Store in-app purchases (US, Japan); your Korean plan page, since the Korean App Store lists none; epop.ai plan pages, December 2026. No trial length is published, so none is shown.',
+  c6l:'Inside the box', c6h:'Five ideas <em>for 2027.</em>',
+  i1:'Open on the ad’s promise', i2:'Ask one question, and use the answer', i3:'A first win before any price', i4:'A paywall that names what they just did', i5:'Make the yearly saving plain', i5r:'+5–10% ARPU',
+  c6s:'Ideas 01–04 are measured on purchases, 05 on revenue per user. Ranges are Adapty’s for a change of this size.',
+  c7l:'The biggest gift', c7h:'A first win <em>before any price.</em>', purch:'purchases', arpu:'ARPU',
+  c7p:'They tap the work words they know and get a level, type “As if.” from your Meta ad, or play the cup round from your AdMob video. All in your own lesson card.',
+  c8l:'One more idea', c8h:'A paywall that names <em>what they just did.</em>',
+  c8p:'Their words and level next to your own chart: top 47.69% after a month, 4.29% after twelve. It opens on their result, then the price.',
+  c9l:'Mark the dates', c9g:'Jan · Mar · Apr', c9h:'New year, <em>new starts.</em>',
+  c9p:'January brings resolutions. Spring brings new school years (March in Korea, April in Japan) and new jobs. Have the first-win launch live before both.',
+  c9q:'“I bought the yearly plan and decided 2026 is the year I study.” Japan, February 2026',
+  c9s:'School years: Korea starts on 1 March, Japan on 1 April. We don’t see your install numbers, so no volumes here.',
+  c10l:'Run together', c10h:'What 2027 <em>could</em> look like.',
+  c10p:'More installs reach their first win before the paywall, and more of them pick the year.',
+  c10s:'The ideas overlap, so they don’t add up. Each change runs as an A/B test against today’s first launch.',
+  c11l:'That’s a wrap', c11h:'Happy new year, <em style="color:#fed473">Epop.</em>',
+  c11p:'The full audit is one tap away: three first launches in your design and at your prices, with all five ideas on the screens where they belong.',
+  b1:'Open the prototype', b2:'Read the full audit', b3:'Book a demo', replay:'Replay from the start',
+  c11s:'From Adapty. Sources: App Store ratings and in-app purchases (Korea 4.7 from 54,260; Japan 4.4 from 5,582; US 4.7 from 2,535), 698 written reviews from 1 Dec 2025 to 1 Dec 2026, and your Korean and Japanese plan pages on epop.ai. The Korean and Japanese versions are our translation.'
+},
+ko: {
+  brand:'Adapty · 연말 그로스 리포트', skip:'리포트로 바로 가기',
+  h1:'말해보카의 2026년, <em>선물로 포장했어요.</em>',
+  introP:'1년간의 리뷰, 요금제, 그리고 2027년을 위한 아이디어 5가지가 들어 있어요. 1분이면 충분해요.',
+  openBtn:'선물 열기', openSmall:'상자를 탭하세요 · 카드 11장 · 약 1분',
+  mini1n:'4.7★', mini1:'한국 앱스토어 평점 54,260개', mini2n:'5', mini2:'2027년 아이디어', mini3n:'+10–20%', mini3:'구매 전환',
+  gifP:'학습자들의 목소리, 요금제, 그리고 2027년을 위한 아이디어 5가지.', gifPill:'선물 열기 →',
+  c1h:'2026년을 말해보카와 함께 보냈어요.', c1t:'한국·일본·미국의 <b>리뷰 698개</b>, 요금제, 첫 레슨까지. 우리가 발견한 것과 2027년을 위한 아이디어 5가지를 전해요.',
+  c2l:'학습자들이 사랑하는 점', c2p:'한국에서 <b>평점 54,260개</b>. 일본 4.4(5,582개), 미국 4.7(2,535개).',
+  q1t:'', q1by:'한국 · 2026년 10월 · ★★★★★',
+  q2t:'“친구와 대화하다가 ‘이거 앱에서 했던 거다!’ 싶은 순간이 몇 번이나 있었어요.”', q2by:'일본 · 2026년 9월 · ★★★★★',
+  c2e:'학습자들은 말해보카를 좋아하는 데서 그치지 않아요. 실제 대화에서 효과를 느끼고 있어요.',
+  c3l:'2025.12 – 2026.12 · 만족 리뷰 537개', c3h:'올해 리뷰가 <em>말한 것.</em>',
+  c3a:'게임 같다, 재밌다고 말해요', c3b:'틀린 것을 몇 분 뒤, 며칠 뒤 다시 알려주는 복습을 칭찬해요', c3c:'처음으로 꾸준히 이어가고 있는 학습 앱이라고 말해요. 매일 하는 분도 많아요',
+  c3w:'<b>가장 바라는 것:</b> 다른 언어 학습(리뷰 6개)과 2인·4인 멤버십의 부활(5개). 팬들이 직접 써 준 성장 아이디어예요.',
+  c3s:'2025년 12월 1일 – 2026년 12월 1일의 리뷰 698개(한국 413, 일본 183, 미국 102)를 모두 읽고, 별 4~5개 리뷰 537개를 직접 읽어 분류했어요. 한국은 최신 500개로 2026년 8월 4일까지 거슬러 갑니다. 한 리뷰가 여러 항목에 들어갈 수 있어요.',
+  c4l:'첫 레슨', c4h:'개의 리뷰가 <em>내 실력을 알게 된 순간</em>을 좋아해요.',
+  c4q:'',
+  c4p:'레벨 테스트는 첫 번째 성취예요. 2027년에는 가격을 보여주기 전에, 광고의 말 그대로 모든 신규 사용자에게 이 순간을 주세요.',
+  c4s:'2026년 8~12월 한국 앱스토어 리뷰 중 레벨 테스트나 ‘아는 단어 수’를 콕 집어 칭찬한 리뷰. 실제 첫 실행 화면은 직접 보지 못했어요.',
+  c5l:'요금제', p1:'12개월, 미국', p1s:' · 월 $8.33', p2:'1개월, 미국', p3:'일본, 연간 · 월간', p4:'한국, 연간 · 월간',
+  c5h:'미국에서 연간 요금제는 월 기준으로 이만큼 저렴해요.',
+  c5p:'일본은 50%(¥11,900 vs ¥23,760), 한국은 49%(₩119,000 vs ₩234,000). 웹 요금제 페이지는 연간을 더 싸게 팔아요: ¥9,900, ₩99,000.',
+  i5c:'아이디어 05 · ARPU +5–10%',
+  c5s:'앱스토어 인앱 결제(미국, 일본), 한국 요금제 페이지(한국 앱스토어에는 표시 없음), epop.ai 요금제 페이지, 2026년 12월. 무료 체험 기간은 공개되지 않아 표시하지 않았어요.',
+  c6l:'상자 속 선물', c6h:'2027년을 위한 <em>아이디어 5가지.</em>',
+  i1:'광고의 약속으로 시작하기', i2:'질문 하나, 그리고 답을 활용하기', i3:'가격 전에 첫 성취', i4:'방금 한 일을 말해주는 페이월', i5:'연간 할인을 한눈에', i5r:'ARPU +5–10%',
+  c6s:'아이디어 01–04는 구매 전환, 05는 사용자당 매출로 측정해요. 범위는 이 정도 변화에 대한 Adapty의 기준이에요.',
+  c7l:'가장 큰 선물', c7h:'가격보다 <em>먼저 첫 성취.</em>', purch:'구매 전환', arpu:'ARPU',
+  c7p:'아는 업무 단어를 탭해 레벨을 받거나, 메타 광고의 “As if.”를 직접 입력하거나, 애드몹 영상의 컵 라운드를 플레이해요. 모두 말해보카의 레슨 카드 그대로.',
+  c8l:'아이디어 하나 더', c8h:'방금 한 일을 <em>말해주는 페이월.</em>',
+  c8p:'내 단어와 레벨을 말해보카의 차트 옆에: 한 달 뒤 상위 47.69%, 12개월 뒤 4.29%. 결과를 먼저 보여주고, 가격은 그다음에.',
+  c9l:'날짜를 기억하세요', c9g:'1월 · 3월 · 4월', c9h:'새해, <em>새로운 시작.</em>',
+  c9p:'1월에는 새해 다짐이, 봄에는 새 학기(한국 3월, 일본 4월)와 새 직장이 찾아와요. 그 전에 ‘첫 성취’ 온보딩을 준비해 두세요.',
+  c9q:'“연간 플랜을 결제하고 2026년은 공부를 열심히 하기로 결심했다.” 일본, 2026년 2월',
+  c9s:'학기 시작: 한국 3월 1일, 일본 4월 1일. 설치 수는 볼 수 없어 수치는 넣지 않았어요.',
+  c10l:'함께 적용하면', c10h:'2027년은 <em>이렇게</em> 될 수 있어요.',
+  c10p:'더 많은 사용자가 페이월 전에 첫 성취를 맛보고, 더 많은 사용자가 연간 요금제를 선택해요.',
+  c10s:'아이디어끼리 겹치는 부분이 있어 단순 합산되지 않아요. 각 변경은 지금의 첫 실행과 A/B 테스트로 비교해요.',
+  c11l:'선물 끝', c11h:'새해 복 많이 받으세요, <em style="color:#fed473">말해보카.</em>',
+  c11p:'전체 리포트는 한 번의 탭으로: 말해보카의 디자인과 가격으로 만든 첫 실행 3가지, 아이디어 5가지가 제자리에 들어가 있어요.',
+  b1:'프로토타입 열기', b2:'전체 리포트 보기', b3:'데모 예약하기', replay:'처음부터 다시 보기',
+  c11s:'Adapty 제공. 출처: 앱스토어 평점과 인앱 결제(한국 4.7·54,260개, 일본 4.4·5,582개, 미국 4.7·2,535개), 2025년 12월 1일 – 2026년 12월 1일 리뷰 698개, epop.ai 한국·일본 요금제 페이지. 한국어와 일본어는 저희 번역이에요.'
+},
+ja: {
+  brand:'Adapty · 年末グロースレポート', skip:'レポートへ進む',
+  h1:'Epopの2026年を、<em>ラッピングしました。</em>',
+  introP:'1年分のレビュー、料金プラン、そして2027年のための5つのアイデアが入っています。1分ほどで見られます。',
+  openBtn:'ギフトを開ける', openSmall:'箱をタップ · カード11枚 · 約1分',
+  mini1n:'4.7★', mini1:'韓国App Storeで54,260件の評価', mini2n:'5', mini2:'2027年のアイデア', mini3n:'+10–20%', mini3:'購入',
+  gifP:'学習者の声、料金プラン、そして2027年のための5つのアイデア。', gifPill:'ギフトを開ける →',
+  c1h:'Epopと過ごした2026年。', c1t:'韓国・日本・米国の<b>レビュー698件</b>、料金プラン、最初のレッスンまで。わかったことと、2027年のための5つのアイデアをお届けします。',
+  c2l:'学習者が愛するところ', c2p:'韓国で<b>54,260件の評価</b>。日本は4.4（5,582件）、米国は4.7（2,535件）。',
+  q1t:'「1か月続けてアメリカ人の先生とレッスンしたら、その日は言葉がすらすら出てきて感動しました。」', q1by:'韓国 · 2026年10月 · ★★★★★',
+  q2t:'', q2by:'日本 · 2026年9月 · ★★★★★',
+  c2e:'学習者はEpopを気に入っているだけではありません。実際の会話で効果を感じています。',
+  c3l:'2025年12月 – 2026年12月 · 高評価レビュー537件', c3h:'今年のレビューが<em>語ったこと。</em>',
+  c3a:'ゲームみたい、楽しいと言っています', c3b:'間違えたところを数分後、数日後にまた出してくれる復習をほめています', c3c:'初めて続いている学習アプリだと言っています。毎日の人も多いです',
+  c3w:'<b>いちばんの要望：</b>ほかの言語の学習（6件）と2人・4人プランの復活（5件）。ファンが書いてくれた成長のアイデアです。',
+  c3s:'2025年12月1日〜2026年12月1日のレビュー698件（韓国413、日本183、米国102）をすべて読み、星4〜5の537件を読んで分類しました。韓国は最新500件で2026年8月4日までさかのぼります。1件が複数の項目に入ることがあります。',
+  c4l:'最初のレッスン', c4h:'件のレビューが、<em>実力がわかる瞬間</em>を楽しんでいます。',
+  c4q:'「自分の単語力は思ったより高い」',
+  c4p:'レベルチェックは最初の達成です。2027年は、価格を見せる前に、広告の言葉のまま、すべての新規ユーザーにこの瞬間を。',
+  c4s:'2026年8〜12月の韓国App Storeレビューのうち、レベルテストや「知っている単語数」を挙げてほめたもの。実際の初回起動はまだ見ていません。',
+  c5l:'料金プラン', p1:'12か月（米国）', p1s:' · 月$8.33', p2:'1か月（米国）', p3:'日本 年額 · 月額', p4:'韓国 年額 · 月額',
+  c5h:'米国では、年額プランは月あたりこれだけお得です。',
+  c5p:'日本は50%（¥11,900 対 ¥23,760）、韓国は49%（₩119,000 対 ₩234,000）。Webのプランページでは年額がさらに安く、¥9,900と₩99,000です。',
+  i5c:'アイデア05 · ARPU +5–10%',
+  c5s:'App Storeのアプリ内課金（米国、日本）、韓国のプランページ（韓国App Storeには表示なし）、epop.aiのプランページ、2026年12月。無料トライアルの期間は公開されていないため表示していません。',
+  c6l:'箱の中身', c6h:'2027年のための<em>5つのアイデア。</em>',
+  i1:'広告の約束から始める', i2:'質問をひとつ、その答えを活かす', i3:'価格の前に最初の達成', i4:'いましたことを伝えるペイウォール', i5:'年額のお得さをひと目で', i5r:'ARPU +5–10%',
+  c6s:'アイデア01〜04は購入、05はユーザーあたりの売上で測ります。範囲はこの規模の変更に対するAdaptyの目安です。',
+  c7l:'いちばんのギフト', c7h:'価格より<em>先に、最初の達成。</em>', purch:'購入', arpu:'ARPU',
+  c7p:'知っている仕事の単語をタップしてレベルをもらう、Meta広告の「As if.」を入力する、AdMob動画のカップのラウンドを遊ぶ。すべてEpopのレッスンカードのままで。',
+  c8l:'もうひとつのアイデア', c8h:'いましたことを<em>伝えるペイウォール。</em>',
+  c8p:'自分の単語とレベルを、Epopのグラフの隣に：1か月後に上位47.69%、12か月後に4.29%。結果を先に、価格はそのあとに。',
+  c9l:'この日を覚えておく', c9g:'1月 · 3月 · 4月', c9h:'新年、<em>新しいスタート。</em>',
+  c9p:'1月は新年の目標、春は新学期（韓国は3月、日本は4月）と新しい仕事。その前に「最初の達成」の初回起動を公開しておきましょう。',
+  c9q:'日本 · 2026年2月のレビュー',
+  c9s:'新学期：韓国は3月1日、日本は4月1日。インストール数は見えないため、数値は入れていません。',
+  c10l:'すべて合わせると', c10h:'2027年は<em>こう</em>なれるかもしれません。',
+  c10p:'より多くの人がペイウォールの前に最初の達成を味わい、より多くの人が年額を選びます。',
+  c10s:'アイデアは重なる部分があるため、単純に足し算はできません。各変更は今の初回起動とA/Bテストで比べます。',
+  c11l:'おしまい', c11h:'よいお年を、<em style="color:#fed473">Epop。</em>',
+  c11p:'レポート全体はワンタップで：Epopのデザインと価格でつくった3つの初回起動に、5つのアイデアがそれぞれの画面に入っています。',
+  b1:'プロトタイプを開く', b2:'レポート全体を読む', b3:'デモを予約する', replay:'最初から見る',
+  c11s:'Adaptyより。出典：App Storeの評価とアプリ内課金（韓国4.7・54,260件、日本4.4・5,582件、米国4.7・2,535件）、2025年12月1日〜2026年12月1日のレビュー698件、epop.aiの韓国・日本プランページ。韓国語と日本語は私たちの翻訳です。'
+}};
+const LANGS = ['en','ko','ja'];
+let lang = Q.get('lang') || store.get('epw-lang') || 'en'; if (!LANGS.includes(lang)) lang = 'en';
+const LOC = {en:'en-US', ko:'ko-KR', ja:'ja-JP'};
+const fmt = (v, dec) => dec ? v.toFixed(dec) : Math.round(v).toLocaleString(LOC[lang]);
+function applyLang(l){
+  lang = l; document.documentElement.lang = l;
+  $$('[data-k]').forEach(el => { const v = T[l][el.dataset.k]; if (v != null) { el.innerHTML = v; el.style.display = v === '' ? 'none' : ''; } });
+  $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === l)));
+  $$('[data-href="proto"]').forEach(a => a.href = './?view=proto&lang=' + l);
+  $$('[data-count]').forEach(el => el.textContent = fmt(+el.dataset.count, +(el.dataset.dec||0)));
+}
+
+/* ───── wrapping-paper patterns: snowflakes and stars ───── */
+const uri = s => `url("data:image/svg+xml,${encodeURIComponent(s)}")`;
+function flake(cx, cy, r){ let d=''; for(let k=0;k<6;k++){ const a=k*Math.PI/3, x=cx+r*Math.cos(a), y=cy+r*Math.sin(a);
+  d+=`M${cx} ${cy}L${x.toFixed(1)} ${y.toFixed(1)}`; const bx=cx+r*.55*Math.cos(a), by=cy+r*.55*Math.sin(a);
+  for(const s of [-1,1]){ const b=a+s*.75; d+=`M${bx.toFixed(1)} ${by.toFixed(1)}L${(bx+r*.34*Math.cos(b)).toFixed(1)} ${(by+r*.34*Math.sin(b)).toFixed(1)}`; } } return d; }
+const star4 = (x, y, r) => `M${x} ${y-r}L${x+r*.28} ${y-r*.28}L${x+r} ${y}L${x+r*.28} ${y+r*.28}L${x} ${y+r}L${x-r*.28} ${y+r*.28}L${x-r} ${y}L${x-r*.28} ${y-r*.28}Z`;
+const R = document.documentElement.style;
+R.setProperty('--pat-snow', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='80' height='80'><path d='${flake(20,20,9)}${flake(60,58,6)}' stroke='#fff' stroke-width='1.6' stroke-linecap='round' fill='none'/><path d='${star4(64,16,3)}${star4(16,62,2.5)}' fill='#FED473'/></svg>`));
+R.setProperty('--pat-snowv', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><path d='${flake(30,30,9)}' stroke='#9787FF' stroke-width='1.6' stroke-linecap='round' fill='none' opacity='.5'/><path d='${star4(90,92,6)}' fill='#8331FF' opacity='.14'/><circle cx='92' cy='28' r='2' fill='#8331FF' opacity='.18'/></svg>`));
+R.setProperty('--pat-snoww', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='90' height='90'><path d='${flake(22,22,8)}' stroke='#fff' stroke-width='1.6' stroke-linecap='round' fill='none'/><path d='${star4(68,66,5)}' fill='#fff'/></svg>`));
+R.setProperty('--pat-paper', uri(`<svg xmlns='http://www.w3.org/2000/svg' width='60' height='60'><path d='${flake(15,15,5.5)}' stroke='#fff' stroke-width='1.3' stroke-linecap='round' fill='none' opacity='.55'/><path d='${star4(45,45,3.8)}' fill='#fff' opacity='.5'/><circle cx='46' cy='13' r='2.2' fill='#FED473'/><circle cx='13' cy='46' r='1.7' fill='#44C7FF'/></svg>`));
+
+/* ───── rays, bursts ───── */
+function rays(svg, n){
+  let s=''; for(let i=0;i<n;i++){ const a=i*2*Math.PI/n, w=Math.PI/n*.55;
+    s+=`<path d="M0 0 L${100*Math.cos(a-w)} ${100*Math.sin(a-w)} L${100*Math.cos(a+w)} ${100*Math.sin(a+w)} Z" fill="#FED473" opacity=".3"/>`; }
+  svg.innerHTML = `<defs><radialGradient id="rg${svg.id}"><stop offset="0" stop-color="#fff6dc" stop-opacity=".95"/><stop offset=".35" stop-color="#FED473" stop-opacity=".4"/><stop offset="1" stop-color="#9787FF" stop-opacity="0"/></radialGradient></defs>`+s+`<circle r="60" fill="url(#rg${svg.id})"/>`;
+}
+rays($('#raysSvg'), 16); rays($('#gsRaysSvg'), 16);
+$$('.burst').forEach(g => { let p=''; const n=22; for(let i=0;i<n*2;i++){ const r=i%2?30:50, a=i*Math.PI/n; p+=`${(r*Math.cos(a)).toFixed(1)},${(r*Math.sin(a)).toFixed(1)} `; } g.innerHTML=`<polygon points="${p}"/>`; });
+(() => { const s = $('#endString'); let h = '<path d="M-2 2 Q 25 11 50 4 T 102 3" stroke="#07003a" stroke-width=".6" fill="none" opacity=".7"/>';
+  const pts = [[6,4.6],[16,7.4],[27,8.4],[38,7],[50,4],[61,4.6],[72,6.2],[83,5.6],[94,3.6]];
+  pts.forEach(([x,y],i) => { const c = LIGHTS[i%5]; h += `<ellipse cx="${x}" cy="${y+1.6}" rx="1.1" ry="1.7" fill="${c}"/><ellipse cx="${x}" cy="${y+1.6}" rx="2.4" ry="3" fill="${c}" opacity=".25"/>`; });
+  s.innerHTML = h; })();
+
+/* ───── string lights in swags, built at real pixel width ───── */
+function lights(el, W, opt){
+  const sw = opt.swags, seg = W / sw, top = opt.top, sag = opt.sag;
+  const pt = (i, t) => { const x0 = seg*i, x1 = seg*(i+1), cx = x0 + seg/2;
+    return [ (1-t)*(1-t)*x0 + 2*(1-t)*t*cx + t*t*x1, (1-t)*(1-t)*top + 2*(1-t)*t*(top+sag*2) + t*t*top ]; };
+  let d = ''; for (let i = 0; i < sw; i++) { const x0 = seg*i; d += `M${x0} ${top}Q${x0+seg/2} ${top+sag*2} ${x0+seg} ${top}`; }
+  el.innerHTML = `<svg width="${W}" height="${opt.h}" viewBox="0 0 ${W} ${opt.h}"><path d="${d}" stroke="#07003a" stroke-width="${opt.sw}" fill="none"/></svg>`;
+  let k = 0;
+  for (let i = 0; i < sw; i++) for (let j = 1; j <= opt.per; j++) {
+    const t = j / (opt.per + 1), [x, y] = pt(i, t), b = document.createElement('i'); b.className = opt.cls;
+    b.style.cssText = `left:${x.toFixed(1)}px;top:${(y + 2).toFixed(1)}px;--c:${LIGHTS[k%5]};--dl:${(-(k*.4)%1.6).toFixed(2)}s;--t:${(1.2+(k%3)*.4).toFixed(1)}s;--on:${(.4 + k*.07).toFixed(2)}s`;
+    el.appendChild(b); k++; }
+}
+
+/* ───── GIF mode ───── */
+if (Q.has('gif')) {
+  document.body.classList.add('gifmode'); const SQ = Q.has('sq'); if (SQ) document.body.classList.add('sq');
+  applyLang(lang);
+  $('#gsGiftSlot').appendChild($('#gift').cloneNode(true));
+  const g = $('#gsGiftSlot .gift'); ['id','tabindex','role'].forEach(a => g.removeAttribute(a));
+  g.querySelector('#bg1').id = 'bg2'; g.querySelectorAll('[fill="url(#bg1)"]').forEach(p => p.setAttribute('fill', 'url(#bg2)'));
+  lights($('#gsGarland'), 600, {swags:3, per:6, top:4, sag:14, sw:1.6, h:60, cls:'gs-bulb'});
+  let seed = 29; const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+  const H = SQ ? 600 : 400; let s = '';
+  for (let i = 0; i < (SQ ? 40 : 30); i++) { const du = [3.2, 6.4, 6.4][i % 3];
+    s += `<i class="gs-flake" style="left:${(rnd()*600).toFixed(0)}px;--s:${(2+rnd()*2.8).toFixed(1)}px;--o:${(.45+rnd()*.5).toFixed(2)};--c:${i%6===0?'#FED473':'#FFFFFF'};--du:${du}s;--dx:${(rnd()*40-20).toFixed(0)}px;--fall:${H+20}px;animation-delay:${(-rnd()*du).toFixed(2)}s"></i>`; }
+  $('#gsSnow').innerHTML = s;
+  let c = ''; for (let i = 0; i < 36; i++) { const a = -Math.PI*(.12+rnd()*.76), v = 90+rnd()*120;
+    c += `<i class="gs-conf" style="--x:${(Math.cos(a)*v).toFixed(0)}px;--y:${(Math.sin(a)*v).toFixed(0)}px;--r:${(rnd()*900-450).toFixed(0)}deg;--w:${(4+rnd()*4).toFixed(1)}px;--h:${(6+rnd()*6).toFixed(1)}px;--c:${COLORS[i%COLORS.length]}"></i>`; }
+  $('#gsGw').insertAdjacentHTML('beforeend', c);
+  window.GIF_MS = 6400; window.GIF_H = H;
+  window.gifAt = ms => document.getAnimations().forEach(a => { a.pause(); a.currentTime = ms; });
+  if (Q.has('t')) requestAnimationFrame(() => gifAt(+Q.get('t')));
+  return;
+}
+
+applyLang(lang);
+
+/* ───── background: bokeh + snow with a few gold flakes ───── */
+(() => { let h=''; const cols=['#FED473','#9787FF','#44C7FF','#8331FF','#FEB6BB'];
+  for (let i=0;i<11;i++) h += `<i style="--c:${cols[i%5]};width:${60+(i*37)%90}px;height:${60+(i*37)%90}px;left:${(i*89)%100}%;top:${(i*53)%85}%;--t:${9+(i%4)*3}s;--dx:${(i%2?1:-1)*40}px;--dy:${(i%3-1)*30}px"></i>`;
+  $('#bokeh').innerHTML = h; })();
+function snowField(canvas, count, opts = {}){
+  const x = canvas.getContext('2d'); let W, H, F = [];
+  function size(){ const d = devicePixelRatio || 1, r = canvas.getBoundingClientRect(); W = canvas.width = Math.max(1, r.width*d); H = canvas.height = Math.max(1, r.height*d);
+    const n = RM ? Math.round(count()/4) : count();
+    F = Array.from({length:n}, (_, i) => { const z = Math.random(); return {x:Math.random()*W, y:Math.random()*H, r:(.8 + z*2.6)*d*(opts.scale||1), v:(.25 + z*1)*d, p:Math.random()*6.28, o:(.25 + z*.6)*(opts.alpha||1), c: i%9===0 ? '#FED473' : '#FFFFFF'}; }); }
+  size(); addEventListener('resize', size);
+  return { size, tick(){ x.clearRect(0,0,W,H);
+    for (const f of F) { if (!RM) { f.y += f.v; f.p += .012; f.x += Math.sin(f.p)*.45; if (f.y > H+5) { f.y = -5; f.x = Math.random()*W; } }
+      x.globalAlpha = f.o; x.beginPath(); x.arc(f.x, f.y, f.r, 0, 6.283); x.fillStyle = f.c; x.fill(); } } };
+}
+const S1 = snowField($('#snow'), () => Math.round(Math.min(200, innerWidth/7)));
+const S2 = snowField($('#ssnow'), () => 40, {alpha:.55, scale:.8});
+let storyOpen = false;
+(function frame(){ if (!storyOpen) S1.tick(); else S2.tick(); requestAnimationFrame(frame); })();
+const LO = () => ({swags: innerWidth < 700 ? 2 : 4, per: 7, top:6, sag:26, sw:2, h:100, cls:'bulb'});
+lights($('#garland'), innerWidth, LO());
+let gw = innerWidth; addEventListener('resize', () => { if (Math.abs(innerWidth - gw) > 40) { gw = innerWidth; lights($('#garland'), innerWidth, LO()); } });
+
+/* ───── confetti ───── */
+const cc = $('#confetti'), cx = cc.getContext('2d'); let bits = [], cRun = false;
+function burst(){
+  if (RM) return; const d = devicePixelRatio || 1; cc.width = innerWidth*d; cc.height = innerHeight*d;
+  const r = $('#gift').getBoundingClientRect(), ox = (r.left + r.width/2)*d, oy = (r.top + r.height*.3)*d;
+  for (let i = 0; i < 200; i++) { const a = -Math.PI*(.1+Math.random()*.8), v = (6+Math.random()*13)*d;
+    bits.push({x:ox, y:oy, vx:Math.cos(a)*v, vy:Math.sin(a)*v, w:(5+Math.random()*6)*d, h:(8+Math.random()*8)*d, r:Math.random()*6, vr:(Math.random()-.5)*.4, c:COLORS[i%COLORS.length], l:1, star: i%7===0}); }
+  if (!cRun) { cRun = true; requestAnimationFrame(cTick); }
+}
+function cTick(){ cx.clearRect(0,0,cc.width,cc.height); const d = devicePixelRatio || 1;
+  bits = bits.filter(b => b.l > 0 && b.y < cc.height+40);
+  for (const b of bits) { b.vy += .32*d; b.vx *= .985; b.vy *= .985; b.x += b.vx; b.y += b.vy; b.r += b.vr; b.l -= .0055;
+    cx.save(); cx.globalAlpha = Math.max(0, Math.min(1, b.l*2)); cx.translate(b.x, b.y); cx.rotate(b.r); cx.fillStyle = b.c;
+    if (b.star) { cx.beginPath(); const s = b.w*.9; for (let k=0;k<8;k++){ const rr = k%2 ? s*.35 : s, a = k*Math.PI/4; cx.lineTo(Math.cos(a)*rr, Math.sin(a)*rr); } cx.fill(); }
+    else { cx.scale(1, Math.cos(b.r*2)); cx.fillRect(-b.w/2, -b.h/2, b.w, b.h); }
+    cx.restore(); }
+  if (bits.length) requestAnimationFrame(cTick); else { cRun = false; cx.clearRect(0,0,cc.width,cc.height); } }
+
+/* ───── story ───── */
+const cards = $$('.card'), story = $('#story'), wrap = $('#wrap');
+$('#bars').innerHTML = cards.map(() => '<div class="pb"><i></i></div>').join('');
+const fills = $$('#bars i');
+let cur = -1, t0 = 0, elapsed = 0, paused = false, raf = 0;
+function setSW(){ document.documentElement.style.setProperty('--sw', story.offsetWidth + 'px'); }
+function countUp(card){
+  card.querySelectorAll('[data-count]').forEach(el => {
+    const to = +el.dataset.count, from = +(el.dataset.from||0), dec = +(el.dataset.dec||0), t1 = performance.now(), D = RM ? 0 : 1100;
+    const step = now => { const k = D ? Math.min(1, (now-t1)/D) : 1, e = 1 - Math.pow(1-k, 3);
+      el.textContent = fmt(from + (to-from)*e, dec); if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step); });
+}
+function show(i){
+  i = Math.max(0, Math.min(cards.length-1, i));
+  cards.forEach((c, k) => c.classList.toggle('on', k === i));
+  story.classList.toggle('light', cards[i].hasAttribute('data-light'));
+  fills.forEach((f, k) => f.style.width = k < i ? '100%' : '0%');
+  cur = i; elapsed = 0; t0 = performance.now(); countUp(cards[i]);
+  history.replaceState(null, '', location.pathname + '?card=' + (i+1) + (Q.get('lang') ? '&lang=' + lang : ''));
+}
+function loop(now){
+  if (!storyOpen) return;
+  if (!paused) { const ms = +cards[cur].dataset.ms, e = elapsed + (now - t0);
+    fills[cur].style.width = Math.min(100, e/ms*100) + '%';
+    if (e >= ms) { if (cur < cards.length-1) show(cur+1); else { fills[cur].style.width = '100%'; paused = true; setPauseIcon(); } } }
+  raf = requestAnimationFrame(loop);
+}
+function setPause(p){ if (p === paused) return; if (p) elapsed += performance.now() - t0; else t0 = performance.now(); paused = p; setPauseIcon(); }
+function setPauseIcon(){ const b = $('#pauseBtn'); b.textContent = paused ? '▶' : '❚❚'; b.setAttribute('aria-label', paused ? 'Play' : 'Pause'); }
+function openStory(i = 0){
+  storyOpen = true; wrap.classList.add('on'); wrap.setAttribute('aria-hidden', 'false'); paused = false; setPauseIcon(); setSW(); S2.size();
+  show(i); cancelAnimationFrame(raf); raf = requestAnimationFrame(loop);
+}
+function closeStory(){
+  storyOpen = false; wrap.classList.remove('on'); wrap.setAttribute('aria-hidden', 'true');
+  cards.forEach(c => c.classList.remove('on'));
+  $('#scene').classList.remove('opened'); history.replaceState(null, '', location.pathname + (Q.get('lang') ? '?lang=' + lang : ''));
+}
+let opening = false;
+function openGift(){
+  if (opening) return; opening = true;
+  $('#scene').classList.add('opened'); setTimeout(burst, 180);
+  setTimeout(() => { openStory(0); opening = false; }, RM ? 200 : 1800);
+}
+$('#gift').addEventListener('click', openGift);
+$('#gift').addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGift(); } });
+$('#openBtn').addEventListener('click', openGift);
+$('#closeBtn').addEventListener('click', e => { e.stopPropagation(); closeStory(); });
+$('#pauseBtn').addEventListener('click', e => { e.stopPropagation(); setPause(!paused); });
+$('#replay').addEventListener('click', e => { e.stopPropagation(); paused = false; setPauseIcon(); show(0); });
+$('#sPrev').addEventListener('click', () => show(cur-1));
+$('#sNext').addEventListener('click', () => { if (cur < cards.length-1) show(cur+1); });
+$$('[data-lang]').forEach(b => b.addEventListener('click', e => { e.stopPropagation(); store.set('epw-lang', b.dataset.lang); applyLang(b.dataset.lang); if (storyOpen) countUp(cards[cur]); }));
+wrap.addEventListener('click', e => { if (e.target === wrap) closeStory(); });
+
+let holdT = 0, held = false, downX = 0;
+const taps = $('#taps');
+taps.addEventListener('pointerdown', e => { downX = e.clientX; held = false; holdT = setTimeout(() => { held = true; setPause(true); }, 240); });
+taps.addEventListener('pointerup', () => { clearTimeout(holdT);
+  if (held) { setPause(false); return; }
+  const r = story.getBoundingClientRect();
+  if (downX - r.left < r.width*.3) show(cur-1); else if (cur < cards.length-1) show(cur+1); });
+taps.addEventListener('pointerleave', () => { clearTimeout(holdT); if (held) { held = false; setPause(false); } });
+addEventListener('keydown', e => { if (!storyOpen) return;
+  if (e.key === 'ArrowRight') { if (cur < cards.length-1) show(cur+1); } else if (e.key === 'ArrowLeft') show(cur-1);
+  else if (e.key === ' ') { e.preventDefault(); setPause(!paused); } else if (e.key === 'Escape') closeStory(); });
+addEventListener('resize', () => { if (storyOpen) { setSW(); S2.size(); } });
+document.addEventListener('visibilitychange', () => { if (storyOpen && document.hidden) setPause(true); });
+
+/* deep links: ?card=n opens on that card, ?open skips the box, ?lang=en|ko|ja */
+if (Q.has('card')) { $('#scene').classList.add('opened'); openStory((+Q.get('card')||1) - 1); }
+else if (Q.has('open')) openGift();
+})();
+</script>
+</body>
+</html>
